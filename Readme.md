@@ -69,11 +69,11 @@ contributions are welcome.
 Community translations and corrections are welcome. To help localize this
 module, choose one of the following:
 
-- [Open a GitHub issue](https://github.com/arithmandar/Atlas-Midnight/issues/new)
+- [Open a GitHub issue](https://github.com/AtlasMods/Atlas-Midnight/issues/new)
   to suggest a translation or report missing or incorrect text. Include the
   affected locale, the current text, your proposed translation, and any
   relevant context.
-- [Create a pull request](https://github.com/arithmandar/Atlas-Midnight/compare)
+- [Create a pull request](https://github.com/AtlasMods/Atlas-Midnight/compare)
   if you would like to submit the translation changes directly.
 
 ## License
